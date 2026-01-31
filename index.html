@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calc">
+    <input type="text" id="screen" placeholder="0" readonly>
+
+    <div class="row">
+        <button onclick="clearScreen()" class="danger">AC</button>
+        <button onclick="appendValue('/')">÷</button>
+        <button onclick="appendValue('*')">×</button>
+        <button onclick="deleteLast()">⌫</button>
+    </div>
+
+    <div class="row">
+        <button onclick="appendValue('7')">7</button>
+        <button onclick="appendValue('8')">8</button>
+        <button onclick="appendValue('9')">9</button>
+        <button onclick="appendValue('-')" class="op">−</button>
+    </div>
+
+    <div class="row">
+        <button onclick="appendValue('4')">4</button>
+        <button onclick="appendValue('5')">5</button>
+        <button onclick="appendValue('6')">6</button>
+        <button onclick="appendValue('+')" class="op">+</button>
+    </div>
+
+    <div class="row">
+        <button onclick="appendValue('1')">1</button>
+        <button onclick="appendValue('2')">2</button>
+        <button onclick="appendValue('3')">3</button>
+        <button onclick="calculate()" class="equal">=</button>
+    </div>
+
+    <div class="row">
+        <button onclick="appendValue('0')" class="wide">0</button>
+        <button onclick="appendValue('.')">.</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
